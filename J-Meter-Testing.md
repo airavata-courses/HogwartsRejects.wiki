@@ -1,6 +1,7 @@
 
 # **J Meter Testing**
 
+_For in detail summary results kindly check J meter test branch which has results and error request percentages in csv files. We stop each test until we start getting errors_
 **
 **
 
