@@ -1,5 +1,5 @@
 
-### Milestone 2
+Moving the project to the cloud 
 
 ### Jetstream instance
 http://js-171-174.jetstream-cloud.org:30000/
