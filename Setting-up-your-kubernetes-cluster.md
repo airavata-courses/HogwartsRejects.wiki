@@ -98,6 +98,7 @@ bash <(curl -s https://raw.githubusercontent.com/airavata-courses/HogwartsReject
 Hogwarts Rejects application is up and running at https://master-ip:30000
 
 If you want to scale up or scale down all the components except Kafka (we are currently not able to provide the option for scaling of Kafka). However, when you execute the above script we have already provided a multi-broker setup. It is fault-tolerant. 
+
 Note: Zookeeper is not fault-tolerant. Don't kill the zookeeper pod (we are working on making zookeeper fault-tolerant).
 
 ```
@@ -105,7 +106,9 @@ bash <(curl -s https://raw.githubusercontent.com/airavata-courses/HogwartsReject
 ```
 
 Post-Processor DB (Mongo) Hosted at 149.165.171.131
+
 User-Management DB(Postgres) Hosted at 149.165.171.117
+
 Session-Management DB(Mongo) Hosted at 149.165.171.77
 
 If you need to inspect please mail me at ```gopikiran292@gmail.com```. I can add your public key to the machine!
