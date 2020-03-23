@@ -35,7 +35,7 @@ Now in this folder you will find the file called ```cluster.tf``` which governs 
 echo $CLUSTER
 ```
 
-Note: You have to be in the directory i.e., /path-to-HogwartsRejects/terraform_scripts/inventory/$CLUSTER
+Note: You have to be in the directory i.e., <path to HogwartsRejects>/terraform_scripts/inventory/$CLUSTER
 
 Once editing is done execute
 
@@ -51,13 +51,15 @@ bash terraform_apply.sh
 
 The above script creates the k8 cluster on jetstream.
 
-Note: If you get any errors then you need to execute ```bash terraform_destroy.sh``` as terraform doesn't rollback if there are any errors.
+Note: If you get any errors then you need to execute ```bash terraform_destroy.sh``` as terraform doesn't rollback if there are any errors. If you don't do it then it will throw conflit errors.
 
 Finally, to destroy the cluster
 
 ```
 bash terraform_destroy.sh
 ```
+
+Note: If you want to reapply the terraform_apply then you need to manually go and delete whatever the conflit is and then run ```bash terraform_apply.sh```
 
 Once the cluster is setup you you need k8s to communicate with each other which is done by the ansible script.
 
@@ -86,3 +88,16 @@ kubectl get nodes
 ```
 
 All the workers should have joined and be in ```READY``` status.
+
+If you need to make the hogwarts rejects application up and running on your k8s cluster.
+
+```
+bash <(curl -s https://raw.githubusercontent.com/airavata-courses/HogwartsRejects/master/hogwarts_rejects_application_k8s.sh)
+```
+
+If you want to scale up or scale down all the components except kafka (we are currently not able to provide the option for scaling of kafka). However, when you execute above script we have already prorived multi broker setup. It is fault tolerent. 
+Note: Zookeeper is not fault tolerent. Don't kill the zookeeper pod (we are working on making zookeeper fault tolerence).
+
+```
+bash <(curl -s https://raw.githubusercontent.com/airavata-courses/HogwartsRejects/master/scale_application.sh)
+```
