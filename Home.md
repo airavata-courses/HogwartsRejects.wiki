@@ -1,8 +1,8 @@
-### ##Jetstream instance
+### Milestone 1
 
-http://js-171-174.jetstream-cloud.org:30000/
+https://github.com/airavata-courses/HogwartsRejects/wiki/Milestone-1
 
 
-### ## Jenkins instance
+### Milestone 2
 
-http://149.165.170.21:8080/
+https://github.com/airavata-courses/HogwartsRejects/wiki/Milestone-1
