@@ -58,3 +58,31 @@ Finally, to destroy the cluster
 ```
 bash terraform_destroy.sh
 ```
+
+Once the cluster is setup you you need k8s to communicate with each other which is done by the ansible script.
+
+Copy the ips that you got from the output of the terraform script. There will be master ip and workers ip.
+
+```
+cd ../../
+ls  -lrth
+```
+
+You should find the file called ```hosts```. Change the ips of masters and workers. If you need to add more wokers please follow the similar naming convention.
+
+To setup k8s cluster run this ansible playbook
+
+```
+ansible-playbook -i hosts --become --become-user root k8s-setup-ansible/intial.yml
+ansible-playbook -i hosts --become --become-user root k8s-setup-ansible/kube-dependencies.yml
+ansible-playbook -i hosts --become --become-user root k8s-setup-ansible/masters.yml
+ansible-playbook -i hosts --become --become-user root k8s-setup-ansible/workers.yml
+```
+
+Once this is done. ssh into the master and execute
+
+```
+kubectl get nodes
+```
+
+All the workers should have joined and be in ```READY``` status.
