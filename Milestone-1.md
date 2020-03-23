@@ -2,7 +2,7 @@
 
 Requires the latest version of docker
 
-System Architecture and Communication
+## System Architecture and Communication
 
 https://github.com/airavata-courses/HogwartsRejects/wiki/System-Architecture
 
