@@ -1,4 +1,3 @@
-# Setting up your own k8s cluster
 This document lists the steps to be followed to create your own k8s cluster
 
 ## Prerequisites
