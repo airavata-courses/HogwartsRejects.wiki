@@ -9,3 +9,6 @@ http://149.165.170.21:8080/
 
 ### Jmeter testing and results
 https://github.com/airavata-courses/HogwartsRejects/wiki/J-Meter-Testing
+
+### Setting up Jenkins for CI/CD
+https://github.com/airavata-courses/HogwartsRejects/wiki/Setting-up-Jenkins
