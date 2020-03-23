@@ -35,7 +35,7 @@ Now in this folder you will find the file called ```cluster.tf``` which governs 
 echo $CLUSTER
 ```
 
-Note: You have to be in the directory i.e., <path to HogwartsRejects>/terraform_scripts/inventory/$CLUSTER
+Note: You have to be in the directory i.e., /path-to-HogwartsRejects/terraform_scripts/inventory/$CLUSTER
 
 Once editing is done execute
 
