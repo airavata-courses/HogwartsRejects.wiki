@@ -12,3 +12,6 @@ https://github.com/airavata-courses/HogwartsRejects/wiki/J-Meter-Testing
 
 ### Setting up Jenkins for CI/CD
 https://github.com/airavata-courses/HogwartsRejects/wiki/Setting-up-Jenkins
+
+### Using the existing CI/CD
+https://github.com/airavata-courses/HogwartsRejects/wiki/Using-the-current-Jenkins-instance
