@@ -1,5 +1,7 @@
 
-Moving the project to the cloud 
+Moving the project to the cloud
+
+Please request for the key to be added if any new keys are needed to be added apart from the keys given in announcements. To ssh into the Jenkins machine ssh shresta@149.165.170.21
 
 ### Jetstream instance
 http://js-171-174.jetstream-cloud.org:30000/
