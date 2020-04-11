@@ -4,7 +4,7 @@ In software architecture, a service mesh is a dedicated infrastructure layer for
 # Problem Statement
 Places, where the current implementation can do better, are inter-service communication, service authorization, security, load balancing, and improved monitoring. By integrating the Service mesh layer above the existing Kubernetes architecture, this can be easily achieved.
 
-Our current distributed weather modeling platform does basic communication among the services using Kubernetes. This leads to aspects. like the system does not scale with load dynamically.
+Our current distributed weather modeling platform does basic communication among the services using Kubernetes. This leads to aspects like the system not scaling with the load dynamically.
 
 # Proposed solution
 
