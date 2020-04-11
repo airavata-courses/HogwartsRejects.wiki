@@ -17,3 +17,7 @@ Desired improvements:
 * **Monitoring** - Using a service mesh, one can collect and provide various system/network metrics.
 * **Sidecar Proxy** - The inter-service communication is done through a side-car. Since their job is to communicate with other microservices, the burden on the microservice can be reduced.
 * **Encryption** - Using service mesh, secure inter-service communication can be implemented. This is done using encryption through a service mesh.
+# Implementation Plan
+# # Phase 1
+# # Phase 2
+# # Phase 3
