@@ -11,12 +11,15 @@ Initial problem statement focused on building service mesh on top of Project 2 t
 We initiated the convesations on the developer list. In fact, team Pika Pika developed the new transport mechanism and we were following the conversation in the mailing list. We also what all that is required with that follow up. Below are the links to the conversations
 
 New Transport Support: (FTP)
+
 https://www.mail-archive.com/dev@airavata.apache.org/msg12645.html
 
 New Client Support (Python)
+
 https://www.mail-archive.com/dev@airavata.apache.org/msg12721.html
 
 Improving the code coverage
+
 https://www.mail-archive.com/dev@airavata.apache.org/msg12720.html
 
 ## Methodology
@@ -26,13 +29,16 @@ Intially we went through the architecture of the Apache Airavata MFT. We forked 
 ## Implementation:
 
 Firstly we did a brainstrom of the MFT architecture. There were implementations of SCP, Local, S3 already. With a bit of code analysis we came to know what needs to be done. The code so modularized that understanding how to implement new transport was as clear as day.
+
 contribution - https://github.com/apache/airavata-mft/commits?author=gkiran292
 
 For client implementation we took inspiration from Apache Airavata Custos. However, implentation was a bit different as we wanted to generate the python code from stubs from the POM plugin. It is evident for java as it has maven support, integrating proto plugin for python plugin got us to do some serious digging.
 Although [protobuf-maven-plugin](https://www.xolstice.org/protobuf-maven-plugin/compile-python-mojo.html) mentions the way to integrate the plugin, it was not obvious. We had to build the plugin from the source to integrate that plugin in the project. Well, we can now integrate the other language plugins with protobuf-maven-plugin by building the proto plugin for thier respective languages from source. 
+
 contribution - https://github.com/apache/airavata-mft/pull/17/commits
 
 For improving the code coverage we stuck to the basics where we tried with local and went ahead with the unit test cases as there had been none already
+
 contribution - https://github.com/apache/airavata-mft/pull/18/commits
 
 ## Evaluation
@@ -50,6 +56,9 @@ Apart from mailing discussion lot of things were suggested and exchanged in the 
 
 GOPI KIRAN 
 https://www.mail-archive.com/dev@airavata.apache.org/msg12645.html
+
 https://www.mail-archive.com/dev@airavata.apache.org/msg12696.html
+
 https://www.mail-archive.com/dev@airavata.apache.org/msg12738.html
+
 https://github.com/apache/airavata-mft/commits?author=gkiran292
