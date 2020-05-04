@@ -1,23 +1,21 @@
 ## Final Problem Statement
 
-Contributing the different features to the Apache OpenSource project Airavata-MFT. We try to focus on the improvements with respect to adding new transport for the MFT and building different clients for the MFT. We will be the focusing on the test driven development where we want to improve the test coverage for the entire project. We are now concentrated on the different transport modules in the project.
+Contributing different features to the Apache OpenSource project Airavata-MFT. We try to focus on the improvements with respect to adding new transport, building different clients for the Airavata-MFT. Also, as part of assignment 3, we are focusing on increasing the test coverage for all the transports protocols and follow test-driven development, an industry-standard, for the protocol that we are developing. We are now concentrating on the different transport modules in the project.
 
 ## Differences from Initial Problem Statement
 
-Initial problem statement focused on building service mesh on top of Project 2 that we had built. We decided the change the approach during phase 1 as we reevaluated our course preference and we wanted to contribute to the apache project. Also, we initially thought that meaningful contribution to Airavata-MFT would be difficult given the time constraint.
+The initial problem statement focused on building service mesh on top of Project 2 that we had built. We decided to change the approach during phase 1 as we reevaluated our course preference and we wanted to contribute to the Apache-MFT project. Also, we initially thought that meaningful contribution to Airavata-MFT would be difficult given the time constraint.
 
 ## Problem Statement Development
 
-We initiated the convesations on the developer list. In fact, team Pika Pika developed the new transport mechanism and we were following the conversation in the mailing list. We also what all that is required with that follow up. Below are the links to the conversations
+We initiated several conversations on the developer mailing list. In fact, when team Pika Pika developed the new transport mechanism and we were following the conversations actively in the mailing list. Below are the links to the conversations where we came up with a problem and initiated a solution for it:
 
 New Transport Support: (FTP)
 
 https://www.mail-archive.com/dev@airavata.apache.org/msg12645.html
 
 New Client Support (Python)
-
 https://www.mail-archive.com/custos@airavata.apache.org/msg00135.html
-
 https://www.mail-archive.com/dev@airavata.apache.org/msg12721.html
 
 Improving the code coverage
@@ -26,7 +24,7 @@ https://www.mail-archive.com/dev@airavata.apache.org/msg12720.html
 
 ## Methodology
 
-Intially we went through the architecture of the Apache Airavata MFT. We forked the repo from the Airavata-MFT and played around did some testing in the local. After resolving initial dependency issues we are able to successfully run the code in our local systems. As far as the investigation is concerned we saw the opportunity to develop the support for new transport. However, we could contibute to one transport although we wanted to contribute more improvements on transport. As far as developing additional client is concerned we were inspired by on of the other Airavata projects (Airavata Custos) where there are multiple language clients. We wanted to implement that in Airavata-MFT. As far as the code coverage is concerned, this was right in front of our noses. Except mft-core module there were no test cases for other modules.
+We started by going through and understanding the architecture of the Apache Airavata MFT. We forked the repo from the Airavata-MFT and played around did some testing in the local. After resolving initial dependency issues, we were able to successfully run the code in our local systems. From our investigation, we saw the opportunity to develop support for new transport. However, we could contribute to only one transport although we wanted to contribute more improvements on transport. As far as developing additional client is concerned we were inspired by one of the other Airavata projects (Airavata Custos) where there are multiple language clients. We wanted to implement that in Airavata-MFT. As far as the code coverage is concerned, this was right in front of our noses. Except mft-core module, none of the other modules had any test cases. The tests written in the mft-core module are not even real tests. Hence we took the initiative to write unit tests following the industry standards and added almost 100% coverage to all the classes we added test cases to.
 
 ## Implementation:
 
@@ -59,12 +57,13 @@ for MFT:
 
 ## Conclusions and Outcomes
 
-The MFT codebase is very well structured. Each and every module is so intuitive and well modularized. We especially appreciate how the stub information is passed on to different modules via the dependency. In fact in our previous projects, we used to transport the proto files every time and it didn't occur to us to build it and transport it as a library. This may be very small and subtle, but we are definitely taking forward this learning for the future. This also helped a bit in our knowledge about version control and Git. Creating relevant pull requests and having code reviewed by others will it brings desired outcomes of our problem statements instilled a learning curve in the team members 
+The MFT codebase is very well structured. Each and every module is so intuitive and well modularized. We especially appreciate how the stub information is passed on to different modules via the dependency. In fact in our previous projects, we used to transport the proto files every time and it didn't occur to us to build it and transport it as a library. This may be very small and subtle, but we are definitely taking forward this learning for the future. This also helped a bit in our knowledge about version control and Git. Creating relevant pull requests and having code reviewed by others will it brings desired outcomes of our problem statements instilled a learning curve in the team members
+
 
 ## Team Member Contributions: 
 
 Heads up!
-Apart from mailing discussion lot of things were suggested and exchanged in the git commit comments and conversations.
+Apart from mailing discussion a lot of things were suggested and exchanged in the git commit comments and conversations.
 
 GOPI KIRAN
  
@@ -89,4 +88,11 @@ https://www.mail-archive.com/custos@airavata.apache.org/msg00141.html
 
 https://github.com/apache/airavata-mft/pull/17
 
-https://github.com/apache/airavata-mft/pull/17/commits
+
+VIVEK SHRESTA
+
+https://www.mail-archive.com/dev@airavata.apache.org/msg12736.html
+
+https://www.mail-archive.com/dev@airavata.apache.org/msg12737.html
+
+2 more mails which aren't synced to the mail-archive yet which details how the code coverage has been increased and the stats of coverage.
