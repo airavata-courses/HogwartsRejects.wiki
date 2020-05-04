@@ -19,5 +19,13 @@ Desired improvements:
 * **Encryption** - Using service mesh, secure inter-service communication can be implemented. This is done using encryption through a service mesh.
 # Implementation Plan
 # # Phase 1
+
+Understanding the working of service mesh on Kubernetes. Working on the sample application and getting into the details of a service mesh with that sample application
+
 # # Phase 2
+
+Implementing the service mesh into our project (Hogwarts Rejects). Troubleshooting the problems that we face during our implementation
+
 # # Phase 3
+
+Setting up of different dashboards and demonstrating the working of a service mesh with the above-mentioned improvements. We will also plan to evaluate the capacity of the cluster and service mesh using the load test.
