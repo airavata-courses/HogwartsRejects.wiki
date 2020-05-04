@@ -16,6 +16,7 @@ https://www.mail-archive.com/dev@airavata.apache.org/msg12645.html
 
 New Client Support (Python)
 
+https://www.mail-archive.com/custos@airavata.apache.org/msg00135.html
 https://www.mail-archive.com/dev@airavata.apache.org/msg12721.html
 
 Improving the code coverage
@@ -42,7 +43,17 @@ For improving the code coverage we stuck to the basics where we tried with local
 contribution - https://github.com/apache/airavata-mft/pull/18/commits
 
 ## Evaluation
-
+1. Identify the issues: The problems we could tackle was either we could expand on the service we has already created. This would add abilities like dynamic load balancing and scaling of the system to adapt, system security, etc. The other issue we faced was the technical difficulty of understanding the entire architecture of MFT or Cust OS, then see what improvements were needed in them. 
+2. Understand everyone's interests: The three team members each wanted to do open source contributions but were not sure about the possibility of doing such in the limited time.
+3. List the possible solutions (options): WE prepared for doing the service mesh while individually trying to understand the MFT and custos codebase. Then we brain stormed together for possible contributions we could make.
+4. Evaluate the options: We found these contributions possible for MFT: 
+* New Transport Support: (FTP)
+* New Client Support (Python)
+* Improving code coverage
+* Implement a service mesh.
+5. Select an option or options: Each of the team members picked up tasks most suited to their skill sets and experience levels.
+6. Document: We wikis for each step of the process.
+7. Agree on contingencies, monitoring, and evaluation: We reached out to regular contributors and maintainers of the code bases about our ideas, implemented them, and asked for improvements. We went through some good refactoring and enhancements before these were accepted. 
 
 ## Conclusions and Outcomes
 
@@ -63,3 +74,13 @@ https://www.mail-archive.com/dev@airavata.apache.org/msg12696.html
 https://www.mail-archive.com/dev@airavata.apache.org/msg12738.html
 
 https://github.com/apache/airavata-mft/commits?author=gkiran292
+
+
+RISHABH GAJRA
+
+https://www.mail-archive.com/custos@airavata.apache.org/msg00135.html
+https://www.mail-archive.com/dev@airavata.apache.org/msg12721.html
+https://www.mail-archive.com/custos@airavata.apache.org/msg00138.html
+https://www.mail-archive.com/custos@airavata.apache.org/msg00141.html
+
+https://github.com/apache/airavata-mft/pull/17
