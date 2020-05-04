@@ -17,6 +17,7 @@ https://www.mail-archive.com/dev@airavata.apache.org/msg12645.html
 New Client Support (Python)
 
 https://www.mail-archive.com/custos@airavata.apache.org/msg00135.html
+
 https://www.mail-archive.com/dev@airavata.apache.org/msg12721.html
 
 Improving the code coverage
@@ -58,8 +59,7 @@ for MFT:
 
 ## Conclusions and Outcomes
 
-The MFT codebase is very well structured. Each and every module is so intuitive and well modularized. We especially appreciate how the stub information is passed on to different modules via the dependency. In fact in our previous projects we used to transport the proto files every time and it didn't occur to us to build it and transport it as library. This may be very small and subtle, but we are definitely taking forward this learning for the future.
-
+The MFT codebase is very well structured. Each and every module is so intuitive and well modularized. We especially appreciate how the stub information is passed on to different modules via the dependency. In fact in our previous projects, we used to transport the proto files every time and it didn't occur to us to build it and transport it as a library. This may be very small and subtle, but we are definitely taking forward this learning for the future. This also helped a bit in our knowledge about version control and Git. Creating relevant pull requests and having code reviewed by others will it brings desired outcomes of our problem statements instilled a learning curve in the team members 
 
 ## Team Member Contributions: 
 
@@ -80,8 +80,11 @@ https://github.com/apache/airavata-mft/commits?author=gkiran292
 RISHABH GAJRA
 
 https://www.mail-archive.com/custos@airavata.apache.org/msg00135.html
+
 https://www.mail-archive.com/dev@airavata.apache.org/msg12721.html
+
 https://www.mail-archive.com/custos@airavata.apache.org/msg00138.html
+
 https://www.mail-archive.com/custos@airavata.apache.org/msg00141.html
 
 https://github.com/apache/airavata-mft/pull/17
