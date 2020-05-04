@@ -28,18 +28,30 @@ We started by going through and understanding the architecture of the Apache Air
 
 ## Implementation:
 
-Firstly we did a brainstrom of the MFT architecture. There were implementations of SCP, Local, S3 already. With a bit of code analysis we came to know what needs to be done. The code so modularized that understanding how to implement new transport was as clear as day.
+Firstly we brainstormed on the MFT architecture. There were implementations of SCP, Local, S3 already implemented. With a bit of code analysis, we came to know what needs to be done. Since the code is already modularized, understanding how to implement new transport was very clear.
 
 contribution - https://github.com/apache/airavata-mft/commits?author=gkiran292
 
-For client implementation we took inspiration from Apache Airavata Custos. However, implentation was a bit different as we wanted to generate the python code from stubs from the POM plugin. It is evident for java as it has maven support, integrating proto plugin for python plugin got us to do some serious digging.
-Although [protobuf-maven-plugin](https://www.xolstice.org/protobuf-maven-plugin/compile-python-mojo.html) mentions the way to integrate the plugin, it was not obvious. We had to build the plugin from the source to integrate that plugin in the project. Well, we can now integrate the other language plugins with protobuf-maven-plugin by building the proto plugin for thier respective languages from source. 
+For client implementation, we took inspiration from Apache Airavata Custos. However, implementation was a bit different as we wanted to generate the python code from stubs from the POM plugin. It is evident for java as it has maven support, integrating proto plugin for python plugin got us to do some serious digging.
+Although [protobuf-maven-plugin](https://www.xolstice.org/protobuf-maven-plugin/compile-python-mojo.html) mentions the way to integrate the plugin, it was not obvious. We had to build the plugin from the source to integrate that plugin in the project. Well, we can now integrate the other language plugins with protobuf-maven-plugin by building the proto plugin for their respective languages from the source. 
 
 contribution - https://github.com/apache/airavata-mft/pull/17/commits
 
 For improving the code coverage we stuck to the basics where we tried with local and went ahead with the unit test cases as there had been none already
 
 contribution - https://github.com/apache/airavata-mft/pull/18/commits
+
+One can look at the sheer volume of tests that were written to cover all the edge cases for the various transport protocols in MFT. In total, 207 test cases were added with the following split:
+Tests:
+TestConnectorResolver.java for ConnectorResolver.java - 25 test cases
+TestFileBasedResourceBackend.java for FileBasedResourceBackend.java - 16 test cases
+TestFileBasedSecretBackend.java for FileBasedSecretBackend.java - 12 test cases
+TestMetadataCollectorResolver.java for MetadataCollectorResolver.java - 9 test cases
+TestResourceServiceHandler.java for ResourceServiceHandler.java - 80 test cases
+TestSecretServiceHandler.java for SecretServiceHandler.java - 52 test cases
+TestSQLResourceBackend.java for SQLResourceBackend.java - 13 test cases
+
+These test cases cover all edge cases making a developer life simple during his/her next contribution.
 
 ## Evaluation
 1. Identify the issues: The problems we could tackle was either we could expand on the service we has already created. This would add abilities like dynamic load balancing and scaling of the system to adapt, system security, etc. The other issue we faced was the technical difficulty of understanding the entire architecture of MFT or Cust OS, then see what improvements were needed in them. 
