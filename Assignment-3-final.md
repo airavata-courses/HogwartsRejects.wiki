@@ -37,7 +37,7 @@ Although [protobuf-maven-plugin](https://www.xolstice.org/protobuf-maven-plugin/
 
 contribution - https://github.com/apache/airavata-mft/pull/17/commits
 
-For improving the code coverage we stuck to the basics where we tried with local and went ahead with the unit test cases as there had been none already
+For improving the code coverage we stuck to the basics where we first tried it in our local by refactoring few necessary classes and went ahead with the unit test cases as there were none already.
 
 contribution - https://github.com/apache/airavata-mft/pull/18/commits
 
@@ -51,12 +51,14 @@ TestResourceServiceHandler.java for ResourceServiceHandler.java - 80 test cases
 TestSecretServiceHandler.java for SecretServiceHandler.java - 52 test cases
 TestSQLResourceBackend.java for SQLResourceBackend.java - 13 test cases
 
+In total, 4190 lines of code were added in this commit.
+
 These test cases cover all edge cases making a developer life simple during his/her next contribution.
 
 ## Evaluation
 1. Identify the issues: The problems we could tackle was either we could expand on the service we has already created. This would add abilities like dynamic load balancing and scaling of the system to adapt, system security, etc. The other issue we faced was the technical difficulty of understanding the entire architecture of MFT or Cust OS, then see what improvements were needed in them. 
 2. Understand everyone's interests: The three team members each wanted to do open source contributions but were not sure about the possibility of doing such in the limited time.
-3. List the possible solutions (options): WE prepared for doing the service mesh while individually trying to understand the MFT and custos codebase. Then we brain stormed together for possible contributions we could make.
+3. List the possible solutions (options): WE prepared for doing the service mesh while individually trying to understand the MFT and custos codebases. Then we brainstormed together for possible contributions we could make.
 4. Evaluate the options: We found these contributions possible 
 * Implement a service mesh.
 for MFT: 
@@ -64,13 +66,12 @@ for MFT:
 * New Client Support (Python)
 * Improving code coverage
 5. Select an option or options: Each of the team members picked up tasks most suited to their skill sets and experience levels.
-6. Document: We wikis for each step of the process.
-7. Agree on contingencies, monitoring, and evaluation: We reached out to regular contributors and maintainers of the code bases about our ideas, implemented them, and asked for improvements. We went through some good refactoring and enhancements before these were accepted. 
+6. Document: We updated wikis for each step of the process.
+7. Agree on contingencies, monitoring, and evaluation: We reached out to regular contributors and maintainers of the codebases about our ideas, implemented them, and asked for improvements. We went through some good refactoring and enhancements before these were accepted. 
 
 ## Conclusions and Outcomes
 
-The MFT codebase is very well structured. Each and every module is so intuitive and well modularized. We especially appreciate how the stub information is passed on to different modules via the dependency. In fact in our previous projects, we used to transport the proto files every time and it didn't occur to us to build it and transport it as a library. This may be very small and subtle, but we are definitely taking forward this learning for the future. This also helped a bit in our knowledge about version control and Git. Creating relevant pull requests and having code reviewed by others will it brings desired outcomes of our problem statements instilled a learning curve in the team members
-
+The MFT codebase is very well structured. Each and every module is so intuitive and well modularized. We especially appreciate how the stub information is passed on to different modules via the dependency. In fact, in our previous projects, we used to transport the proto files every time and it didn't occur to us to build it and transport it as a library. This may be very small and subtle, but we are definitely taking forward this learning for the future. This also helped a bit in our knowledge about version control and Git. Creating relevant pull requests and having code reviewed by others definitely brings the desired outcomes of our problem statements.
 
 ## Team Member Contributions: 
 
@@ -107,4 +108,4 @@ https://www.mail-archive.com/dev@airavata.apache.org/msg12736.html
 
 https://www.mail-archive.com/dev@airavata.apache.org/msg12737.html
 
-2 more mails which aren't synced to the mail-archive yet which details how the code coverage has been increased and the stats of coverage.
+2 more emails which aren't synced to the mail-archive yet which details how the code coverage has been increased and the stats of coverage.
